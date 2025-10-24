@@ -1,0 +1,27 @@
+From: Lisa Wang <lisa.wang@university.edu>
+To: user@example.com
+Subject: Family Gathering This Weekend
+Date: Sat, 27 Sep 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Education Weekly Digest - Issue #159
+
+Hello Subscriber,
+
+Here are this week's top stories in science:
+
+1. Market trends and investment opportunities
+
+2. Career advancement strategies
+
+Featured Article:
+"Innovations in Remote Learning"
+
+Read the full article on our website: https://newsletter.example.com/issue-918
+
+To manage your subscription preferences, visit your account settings.
+
+Best regards,
+The Education Digest Team

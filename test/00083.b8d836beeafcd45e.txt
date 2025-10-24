@@ -1,0 +1,26 @@
+From: Lisa Wang <lisa.wang@company.com>
+To: user@example.com
+Subject: Homework Assignment
+Date: Thu, 25 Sep 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Hi Team,
+
+Just wanted to provide an update on the Marketing Campaign.
+
+We're currently at 71% completion and on track to meet our deadline of end of month.
+
+Key accomplishments:
+- Completed user testing
+- Coordinated with stakeholders
+
+Next steps:
+- Please review the attached document
+- Provide feedback by Monday
+
+Let me know if you have any questions.
+
+Best regards,
+Emily

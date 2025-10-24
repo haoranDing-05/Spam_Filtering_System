@@ -1,0 +1,25 @@
+From: John Smith <john.smith@hotmail.com>
+To: user@example.com
+Subject: Quarterly Report Attached
+Date: Thu, 16 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+You're Invited: Company Picnic
+
+Hi everyone!
+
+You're invited to our upcoming team building event!
+
+Details:
+Date: Thursday, October 25
+Time: 8:00 PM
+Location: The Downtown Cafe
+
+Let me know if you can make it and if you have any dietary restrictions.
+
+Looking forward to seeing everyone!
+
+Warm regards,
+The Social Committee

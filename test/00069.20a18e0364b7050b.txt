@@ -1,0 +1,27 @@
+From: Mike Brown <mike.brown@gmail.com>
+To: user@example.com
+Subject: Lunch Plans This Week?
+Date: Sat, 04 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Education Weekly Digest - Issue #549
+
+Hello Subscriber,
+
+Here are this week's top stories in education:
+
+1. Educational reforms and their impact
+
+2. Health and wellness recommendations
+
+Featured Article:
+"Mental Health Awareness in the Workplace"
+
+Read the full article on our website: https://newsletter.example.com/issue-294
+
+To manage your subscription preferences, visit your account settings.
+
+Best regards,
+The Education Digest Team

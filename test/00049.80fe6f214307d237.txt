@@ -1,0 +1,26 @@
+From: David Chen <david.chen@yahoo.com>
+To: user@example.com
+Subject: Team Building Event
+Date: Wed, 22 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Hi Team,
+
+Just wanted to provide an update on the Product Launch.
+
+We're currently at 63% completion and on track to meet our deadline of next week.
+
+Key accomplishments:
+- Implemented core features
+- Updated documentation
+
+Next steps:
+- Please review the attached document
+- Provide feedback by tomorrow
+
+Let me know if you have any questions.
+
+Best regards,
+Mike

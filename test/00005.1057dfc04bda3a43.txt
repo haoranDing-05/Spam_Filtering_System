@@ -1,0 +1,26 @@
+From: Account Services <account.services@deal.org>
+To: user@example.com
+Subject: Free Gift Card Waiting For You
+Date: Wed, 01 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+SECURITY ALERT: Unusual Login Detected
+
+Dear Citibank Customer,
+
+We detected a login to your account from a new device in Nigeria.
+
+If this was you, no action is needed.
+
+If this wasn't you, please verify your identity immediately:
+
+VERIFY NOW: http://verify-citibank.com/secure
+
+Failure to verify within 24 hours will result in account suspension.
+
+Sincerely,
+HSBC Security Team
+
+Note: This is an automated message. Please do not reply.

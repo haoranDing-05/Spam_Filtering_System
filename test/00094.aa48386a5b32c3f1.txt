@@ -1,0 +1,27 @@
+From: John Smith <john.smith@hotmail.com>
+To: user@example.com
+Subject: Birthday Party Invitation
+Date: Thu, 02 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Technology Weekly Digest - Issue #852
+
+Hello Subscriber,
+
+Here are this week's top stories in technology:
+
+1. New study reveals benefits of Mediterranean diet
+
+2. Expert analysis on current industry developments
+
+Featured Article:
+"The Future of Artificial Intelligence in Healthcare"
+
+Read the full article on our website: https://newsletter.example.com/issue-232
+
+To manage your subscription preferences, visit your account settings.
+
+Best regards,
+The Technology Digest Team

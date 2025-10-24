@@ -1,0 +1,20 @@
+From: Mike Brown <mike.brown@university.edu>
+To: user@example.com
+Subject: Dinner Reservation Confirmed
+Date: Fri, 10 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Hey Friend!
+
+Hope you're doing well! Just wanted to check in and see how things are going.
+
+I was thinking we should plan a get-together soon.
+
+Say hi to the family for me!
+
+Talk soon!
+
+Best,
+Alex

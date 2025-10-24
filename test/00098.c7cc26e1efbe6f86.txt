@@ -1,0 +1,27 @@
+From: John Smith <john.smith@gmail.com>
+To: user@example.com
+Subject: Quarterly Report Attached
+Date: Fri, 03 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Health Weekly Digest - Issue #138
+
+Hello Subscriber,
+
+Here are this week's top stories in technology:
+
+1. Breakthrough in renewable energy technology
+
+2. Expert analysis on current industry developments
+
+Featured Article:
+"Innovations in Remote Learning"
+
+Read the full article on our website: https://newsletter.example.com/issue-640
+
+To manage your subscription preferences, visit your account settings.
+
+Best regards,
+The Technology Digest Team

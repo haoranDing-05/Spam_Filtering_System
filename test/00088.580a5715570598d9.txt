@@ -1,0 +1,20 @@
+From: Sarah Johnson <sarah.johnson@hotmail.com>
+To: user@example.com
+Subject: Birthday Party Invitation
+Date: Wed, 01 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Hey Friend!
+
+Hope you're doing well! Just wanted to check in and see how things are going.
+
+I tried that new restaurant you recommended - it was amazing!
+
+We should catch up over coffee sometime.
+
+Talk soon!
+
+Take care,
+Jordan

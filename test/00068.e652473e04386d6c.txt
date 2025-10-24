@@ -1,0 +1,20 @@
+From: David Chen <david.chen@company.com>
+To: user@example.com
+Subject: Homework Assignment
+Date: Sun, 05 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Hey Mom!
+
+Hope you're doing well! Just wanted to check in and see how things are going.
+
+I tried that new restaurant you recommended - it was amazing!
+
+Let me know when you're free for a call.
+
+Talk soon!
+
+Best,
+Jordan

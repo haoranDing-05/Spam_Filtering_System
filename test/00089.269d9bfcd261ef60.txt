@@ -1,0 +1,27 @@
+From: John Smith <john.smith@university.edu>
+To: user@example.com
+Subject: Team Building Event
+Date: Sat, 18 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Science Weekly Digest - Issue #755
+
+Hello Subscriber,
+
+Here are this week's top stories in business:
+
+1. Breakthrough in renewable energy technology
+
+2. Career advancement strategies
+
+Featured Article:
+"The Future of Artificial Intelligence in Healthcare"
+
+Read the full article on our website: https://newsletter.example.com/issue-545
+
+To manage your subscription preferences, visit your account settings.
+
+Best regards,
+The Business Digest Team

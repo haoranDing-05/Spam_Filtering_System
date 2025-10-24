@@ -1,0 +1,27 @@
+From: Lisa Wang <lisa.wang@hotmail.com>
+To: user@example.com
+Subject: Quarterly Report Attached
+Date: Mon, 06 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Education Weekly Digest - Issue #202
+
+Hello Subscriber,
+
+Here are this week's top stories in science:
+
+1. Market trends and investment opportunities
+
+2. Career advancement strategies
+
+Featured Article:
+"Innovations in Remote Learning"
+
+Read the full article on our website: https://newsletter.example.com/issue-580
+
+To manage your subscription preferences, visit your account settings.
+
+Best regards,
+The Education Digest Team

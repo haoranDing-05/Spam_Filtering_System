@@ -1,0 +1,25 @@
+From: David Chen <david.chen@university.edu>
+To: user@example.com
+Subject: Birthday Party Invitation
+Date: Thu, 23 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+You're Invited: Team Lunch
+
+Hi everyone!
+
+You're invited to our special team building event!
+
+Details:
+Date: Saturday, December 7
+Time: 6:00 PM
+Location: The Downtown Cafe
+
+Feel free to bring a friend or family member!
+
+Looking forward to seeing everyone!
+
+Warm regards,
+Event Organizers

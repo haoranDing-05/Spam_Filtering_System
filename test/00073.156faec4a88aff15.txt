@@ -1,0 +1,20 @@
+From: David Chen <david.chen@yahoo.com>
+To: user@example.com
+Subject: Lunch Plans This Week?
+Date: Thu, 09 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Hey Dad!
+
+Hope you're doing well! Just wanted to check in and see how things are going.
+
+I tried that new restaurant you recommended - it was amazing!
+
+We should catch up over coffee sometime.
+
+Talk soon!
+
+Cheers,
+Jamie

@@ -1,0 +1,25 @@
+From: John Smith <john.smith@hotmail.com>
+To: user@example.com
+Subject: Team Building Event
+Date: Thu, 02 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+You're Invited: Team Lunch
+
+Hi everyone!
+
+You're invited to our upcoming birthday celebration!
+
+Details:
+Date: Friday, November 15
+Time: 6:00 PM
+Location: Central Park
+
+Please RSVP by next Friday so we can finalize arrangements.
+
+Looking forward to seeing everyone!
+
+Warm regards,
+The Social Committee

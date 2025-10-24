@@ -1,0 +1,27 @@
+From: Sarah Johnson <sarah.johnson@hotmail.com>
+To: user@example.com
+Subject: Team Building Event
+Date: Sat, 18 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Education Weekly Digest - Issue #134
+
+Hello Subscriber,
+
+Here are this week's top stories in education:
+
+1. Educational reforms and their impact
+
+2. Tips for improving productivity and efficiency
+
+Featured Article:
+"Sustainable Business Practices for 2024"
+
+Read the full article on our website: https://newsletter.example.com/issue-362
+
+To manage your subscription preferences, visit your account settings.
+
+Best regards,
+The Science Digest Team

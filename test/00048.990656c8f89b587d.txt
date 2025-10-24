@@ -1,0 +1,25 @@
+From: David Chen <david.chen@company.com>
+To: user@example.com
+Subject: Homework Assignment
+Date: Sun, 05 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+You're Invited: Company Picnic
+
+Hi everyone!
+
+You're invited to our upcoming holiday party!
+
+Details:
+Date: Friday, November 15
+Time: 5:00 PM
+Location: The Downtown Cafe
+
+Feel free to bring a friend or family member!
+
+Looking forward to seeing everyone!
+
+Warm regards,
+Event Organizers

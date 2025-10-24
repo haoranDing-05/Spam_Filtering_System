@@ -1,0 +1,26 @@
+From: Mike Brown <mike.brown@hotmail.com>
+To: user@example.com
+Subject: Dinner Reservation Confirmed
+Date: Thu, 09 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+Hi Team,
+
+Just wanted to provide an update on the Product Launch.
+
+We're currently at 62% completion and on track to meet our deadline of next week.
+
+Key accomplishments:
+- Completed user testing
+- Updated documentation
+
+Next steps:
+- Please review the attached document
+- Provide feedback by Monday
+
+Let me know if you have any questions.
+
+Best regards,
+John

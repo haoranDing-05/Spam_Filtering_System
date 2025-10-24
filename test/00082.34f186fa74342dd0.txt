@@ -1,0 +1,25 @@
+From: Lisa Wang <lisa.wang@company.com>
+To: user@example.com
+Subject: Meeting Reminder for Tomorrow
+Date: Wed, 15 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+You're Invited: Team Lunch
+
+Hi everyone!
+
+You're invited to our upcoming holiday party!
+
+Details:
+Date: Friday, November 15
+Time: 7:00 PM
+Location: The Downtown Cafe
+
+Please RSVP by next Friday so we can finalize arrangements.
+
+Looking forward to seeing everyone!
+
+Warm regards,
+The Social Committee

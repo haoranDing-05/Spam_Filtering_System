@@ -1,0 +1,30 @@
+From: Customer Support <customer.support@winning.com>
+To: user@example.com
+Subject: Special Promotion Just For You
+Date: Mon, 29 Sep 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+*** OFFICIAL WINNING NOTIFICATION ***
+
+CONGRATULATIONS!
+
+You have been selected as the Grand Prize winner of our 2023 Annual Promotion!
+
+Your Prize: Amazon Gift Card
+
+To claim your prize, please respond within 24 hours with:
+- Full Name
+- Address
+- Phone Number
+
+Or call our claims department: 1-800-345-3904
+
+Reference Number: WN-687952
+Claim Code: CC-5762
+
+This is a limited time offer. Don't miss your chance!
+
+Sincerely,
+Prize Distribution Center

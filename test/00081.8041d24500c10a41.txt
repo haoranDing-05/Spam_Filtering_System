@@ -1,0 +1,25 @@
+From: John Smith <john.smith@yahoo.com>
+To: user@example.com
+Subject: Quarterly Report Attached
+Date: Mon, 29 Sep 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+You're Invited: Team Lunch
+
+Hi everyone!
+
+You're invited to our annual team building event!
+
+Details:
+Date: Saturday, December 7
+Time: 6:00 PM
+Location: My House
+
+We'll provide food and drinks - just bring your good mood!
+
+Looking forward to seeing everyone!
+
+Warm regards,
+Your Colleagues

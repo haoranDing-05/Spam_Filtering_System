@@ -1,0 +1,25 @@
+From: Mike Brown <mike.brown@university.edu>
+To: user@example.com
+Subject: Lunch Plans This Week?
+Date: Thu, 25 Sep 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+You're Invited: Holiday Gathering
+
+Hi everyone!
+
+You're invited to our annual team building event!
+
+Details:
+Date: Friday, November 15
+Time: 6:00 PM
+Location: My House
+
+Please RSVP by next Friday so we can finalize arrangements.
+
+Looking forward to seeing everyone!
+
+Warm regards,
+Your Colleagues

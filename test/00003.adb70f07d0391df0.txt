@@ -1,0 +1,27 @@
+From: Promotions <promotions@freeclub.net>
+To: user@example.com
+Subject: Limited Time Offer - 80% Discount
+Date: Sun, 05 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+FLASH SALE: 85% OFF MACBOOK!
+
+HURRY! This offer ends in 8 hours!
+
+We're offering an exclusive 84% discount on the latest Samsung TV for our selected customers.
+
+Original Price: $993
+Your Price: $157
+
+Features:
+• Limited Edition
+• Free Shipping
+• 30-Day Money Back Guarantee
+
+Shop Now: http://deals263.store/bestoffer
+
+Use code: SAVE74
+
+Limited quantities available!

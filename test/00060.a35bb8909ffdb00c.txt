@@ -1,0 +1,25 @@
+From: David Chen <david.chen@hotmail.com>
+To: user@example.com
+Subject: Meeting Reminder for Tomorrow
+Date: Thu, 09 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+You're Invited: Birthday Party
+
+Hi everyone!
+
+You're invited to our annual birthday celebration!
+
+Details:
+Date: Saturday, December 7
+Time: 6:00 PM
+Location: Office Conference Room
+
+Feel free to bring a friend or family member!
+
+Looking forward to seeing everyone!
+
+Warm regards,
+Your Colleagues

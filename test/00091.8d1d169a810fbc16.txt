@@ -1,0 +1,25 @@
+From: Sarah Johnson <sarah.johnson@hotmail.com>
+To: user@example.com
+Subject: Project Update and Timeline
+Date: Fri, 17 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+You're Invited: Holiday Gathering
+
+Hi everyone!
+
+You're invited to our special get-together!
+
+Details:
+Date: Friday, November 15
+Time: 8:00 PM
+Location: The Downtown Cafe
+
+We'll provide food and drinks - just bring your good mood!
+
+Looking forward to seeing everyone!
+
+Warm regards,
+Your Colleagues

@@ -1,0 +1,25 @@
+From: Sarah Johnson <sarah.johnson@company.com>
+To: user@example.com
+Subject: Family Gathering This Weekend
+Date: Thu, 16 Oct 2025 15:18:17 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+
+You're Invited: Birthday Party
+
+Hi everyone!
+
+You're invited to our upcoming birthday celebration!
+
+Details:
+Date: Thursday, October 25
+Time: 6:00 PM
+Location: Central Park
+
+Feel free to bring a friend or family member!
+
+Looking forward to seeing everyone!
+
+Warm regards,
+The Social Committee
